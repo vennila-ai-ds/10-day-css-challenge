@@ -1,5 +1,5 @@
 # 10-day-css-challenge
-- [Day 1 Challenge]()
+- [Day 1 Challenge](https://vennila-ai-ds.github.io/css-challenge/)
 - [Day 2 Challenge](https://github.io)
 - [Day 3 Challenge](https://github.io)
 - [Day 4 Challenge](https://github.io)
