@@ -6,6 +6,6 @@
 - [Day 5 Challenge](https://vennila-ai-ds.github.io/css-hover-transition/)
 - [Day 6 Challenge](https://vennila-ai-ds.github.io/css-positioning/)
 - [Day 7 Challenge](https://vennila-ai-ds.github.io/css-pseudo-class/)
-- [Day 8 Challenge](https://github.io)
+- [Day 8 Challenge](https://vennila-ai-ds.github.io/css-responsive-design/)
 - [Day 9 Challenge](https://github.io)
 - [Day 10 Challenge](https://github.io)
