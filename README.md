@@ -1,7 +1,7 @@
 # 10-day-css-challenge
 - [Day 1 Challenge](https://vennila-ai-ds.github.io/css-challenge/)
 - [Day 2 Challenge](https://vennila-ai-ds.github.io/css-box-model/)
-- [Day 3 Challenge](https://github.io)
+- [Day 3 Challenge](https://vennila-ai-ds.github.io/css-flexbox-practice/)
 - [Day 4 Challenge](https://github.io)
 - [Day 5 Challenge](https://github.io)
 - [Day 6 Challenge](https://github.io)
