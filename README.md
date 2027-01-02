@@ -1,5 +1,5 @@
-10-Day CSS Challenge
-A collection of 10 daily HTML and CSS practice projects to improve frontend development skills.
+**10-Day CSS Challenge 
+  A collection of 10 daily HTML and CSS practice projects to improve frontend development skills.
 Daily Challenges
 - [Day 1 Challenge](https://vennila-ai-ds.github.io/css-challenge/)
 - [Day 2 Challenge](https://vennila-ai-ds.github.io/css-box-model/)
@@ -12,8 +12,8 @@ Daily Challenges
 - [Day 9 Challenge](https://vennila-ai-ds.github.io/css-animation/)
 - [Day 10 Challenge](https://vennila-ai-ds.github.io/portfolio/)
 **Technologies Used
-HTML5
-CSS3
+  HTML5
+  CSS3
 
 **Author
-Vennila
+  Vennila
